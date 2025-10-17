@@ -90,7 +90,7 @@ public class DDosGlobe extends Application {
     PhongMaterial earthMaterial = new PhongMaterial();
     
     // Load image as a resource
-    Image earthImage = new Image(getClass().getResourceAsStream("/textures/earth3 .jpg"));
+    Image earthImage = new Image(getClass().getResourceAsStream("/textures/earth3.jpg"));
     if (earthImage.isError()) {
         System.err.println("Failed to load earth texture: " + earthImage.getException());
     }
